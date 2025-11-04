@@ -22852,10 +22852,10 @@
 		"LootBiasingChanceOverride": 0,
 		"Item1": "[LTID]GypsumBlue",
 		"Item2": "[LBID]DungeonBossGear",
-		"Item4": "[LBID]DungeonMateriaBoss",
-		"Item5": "[LBID]HeartGemRunes",
-		"Item6": "[LTID]CreatureLootDungeonBossEquipment",
-		"Item7": "[LBID]DungeonSpecialResources",
+		"Item3": "[LBID]DungeonMateriaBoss",
+		"Item4": "[LBID]HeartGemRunes",
+		"Item5": "[LTID]CreatureLootDungeonBossEquipment",
+		"Item6": "[LBID]DungeonSpecialResources",
 		"Item8": "[LBID]ExpeditionMcGuffins"
 	},
 	{
@@ -22866,10 +22866,10 @@
 		"LootBiasingChanceOverride": 0,
 		"Item1": "1",
 		"Item2": "1",
+		"Item3": "1",
 		"Item4": "1",
 		"Item5": "1",
 		"Item6": "1",
-		"Item7": "1",
 		"Item8": "1"
 	},
 	{
@@ -22880,10 +22880,10 @@
 		"LootBiasingChanceOverride": 0,
 		"Item1": "0",
 		"Item2": "50000",
-		"Item4": "0",
-		"Item5": "10000",
-		"Item6": "0",
-		"Item7": "80000",
+		"Item3": "0",
+		"Item4": "10000",
+		"Item5": "0",
+		"Item6": "80000",
 		"Item8": "50000"
 	},
 	{
@@ -40898,221 +40898,6 @@
 		"Item1": "59"
 	},
 	{
-		"LootTableID": "Halloween_Boss",
-		"AND/OR": "AND",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "NH_Baalphazu_Ichor",
-		"Item2": "[LTID]Halloween_Costumes",
-		"Item3": "[LTID]Halloween_BossArmor"
-	},
-	{
-		"LootTableID": "Halloween_Boss_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1"
-	},
-	{
-		"LootTableID": "Halloween_Boss_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0",
-		"Item2": "0",
-		"Item3": "0"
-	},
-	{
-		"LootTableID": "Halloween_Costumes",
-		"AND/OR": "OR",
-		"Conditions": ["[LIM]Halloween_Costumes"],
-		"TriggerLimitOnVisit": "TRUE",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "NH_Costume_Adiana",
-		"Item2": "NH_Costume_Thorpe",
-		"Item3": "NH_Costume_Anubian_Horus",
-		"Item4": "NH_Costume_Lost_Monarch"
-	},
-	{
-		"LootTableID": "Halloween_Costumes_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1",
-		"Item4": "1"
-	},
-	{
-		"LootTableID": "Halloween_Costumes_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0",
-		"Item2": "25",
-		"Item3": "50",
-		"Item4": "75"
-	},
-	{
-		"LootTableID": "Halloween_BossArmor",
-		"AND/OR": "OR",
-		"Conditions": ["[LIM]Halloween_BossArmor"],
-		"TriggerLimitOnVisit": "TRUE",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "[LBID]Halloween2025_Armor"
-	},
-	{
-		"LootTableID": "Halloween_BossArmor_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1"
-	},
-	{
-		"LootTableID": "Halloween_BossArmor_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0"
-	},
-	{
-		"LootTableID": "Halloween_Cauldron",
-		"AND/OR": "AND",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "NH_CauldronCache"
-	},
-	{
-		"LootTableID": "Halloween_Cauldron_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1"
-	},
-	{
-		"LootTableID": "Halloween_Cauldron_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCache",
-		"AND/OR": "AND",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "[LTID]Halloween_CauldronTokens",
-		"Item2": "[LBID]NightveilCoinBag",
-		"Item3": "[LTID]GypsumWhiteTable",
-		"Item4": "[LTID]Halloween_CauldronCacheSkins"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCache_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1",
-		"Item4": "1"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCache_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "5",
-		"Item2": "5",
-		"Item3": "5",
-		"Item4": "95"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCacheSkins",
-		"AND/OR": "OR",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "EntDisplay_Skin_Head_Nightveil_JingleJester",
-		"Item2": "EntDisplay_Skin_Head_Nightveil_Toothy",
-		"Item3": "EntDisplay_Skin_Head_Nightveil_MaskGraftedSpider"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCacheSkins_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1"
-	},
-	{
-		"LootTableID": "Halloween_CauldronCacheSkins_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "33",
-		"Item2": "33",
-		"Item3": "33"
-	},
-	{
-		"LootTableID": "Halloween_CauldronTokens",
-		"AND/OR": "OR",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "NightveilHallow_Token",
-		"Item2": "NightveilHallow_Token",
-		"Item3": "NightveilHallow_Token"
-	},
-	{
-		"LootTableID": "Halloween_CauldronTokens_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "7",
-		"Item2": "10",
-		"Item3": "13"
-	},
-	{
-		"LootTableID": "Halloween_CauldronTokens_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "16",
-		"Item3": "81"
-	},
-	{
 		"LootTableID": "Halloween_QuestCache",
 		"AND/OR": "AND",
 		"HWMMult": 0,
@@ -41142,154 +40927,6 @@
 		"Item1": "1",
 		"Item2": "1",
 		"Item3": "1"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket",
-		"AND/OR": "AND",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "[LTID]Halloween_TreatBasket_Tokens",
-		"Item2": "[LTID]Halloween_TreatBasket_Candy",
-		"Item3": "[LTID]Halloween_TreatBasket_ArmorChance",
-		"Item4": "[LTID]Halloween_CauldronCacheSkins"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1",
-		"Item4": "1"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0",
-		"Item2": "0",
-		"Item3": "0",
-		"Item4": "95"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_ArmorChance",
-		"AND/OR": "AND",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "[LBID]Halloween2025_Armor"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_ArmorChance_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_ArmorChance_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "90"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Tokens",
-		"AND/OR": "AND",
-		"Conditions": ["[LIM]TreatBasket_Tokens"],
-		"TriggerLimitOnVisit": "TRUE",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "NightveilHallow_Token"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Tokens_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "2"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Tokens_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Candy",
-		"AND/OR": "OR",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "[LTID]Halloween_BlackLicoriceRoll",
-		"Item2": "FoodCorruptedChocolateT5",
-		"Item3": "FoodAncientGummyBearT5",
-		"Item4": "FoodAngryEarthCandyFishT5"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Candy_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1",
-		"Item3": "1",
-		"Item4": "1"
-	},
-	{
-		"LootTableID": "Halloween_TreatBasket_Candy_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0",
-		"Item2": "0",
-		"Item3": "0",
-		"Item4": "0"
-	},
-	{
-		"LootTableID": "Halloween_BlackLicoriceRoll",
-		"AND/OR": "OR",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "FoodLostBlackLicoriceT5",
-		"Item2": "FoodLostBlackLicoriceT5Bad"
-	},
-	{
-		"LootTableID": "Halloween_BlackLicoriceRoll_Qty",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 0,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
-		"Item2": "1"
-	},
-	{
-		"LootTableID": "Halloween_BlackLicoriceRoll_Probs",
-		"HWMMult": 0,
-		"GSBonus": 0,
-		"MaxRoll": 100,
-		"LootBiasingChanceOverride": 0,
-		"Item1": "0",
-		"Item2": "99"
 	},
 	{
 		"LootTableID": "Spring_Prismabloom_Roll",
@@ -51838,6 +51475,42 @@
 		"Item5": "0"
 	},
 	{
+		"LootTableID": "DoubloonCrateDagger",
+		"AND/OR": "OR",
+		"RollBonusSetting": "ClampMax",
+		"UseLevelGS": "TRUE",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1hDagger_Slot2_DropT5_PvP",
+		"GearScoreRange1": "750",
+		"Item2": "1hDagger_Slot3_DropT5_PvP",
+		"GearScoreRange2": "750",
+		"Item3": "1hDagger_Slot4_DropT5_PvP",
+		"GearScoreRange3": "750"
+	},
+	{
+		"LootTableID": "DoubloonCrateDagger_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1",
+		"Item2": "1",
+		"Item3": "1"
+	},
+	{
+		"LootTableID": "DoubloonCrateDagger_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0",
+		"Item2": "0",
+		"Item3": "0"
+	},
+	{
 		"LootTableID": "Cursed10ws_WyrdwoodTreeTiny",
 		"AND/OR": "AND",
 		"RollBonusSetting": "AddToRoll",
@@ -56159,6 +55832,213 @@
 		"Item2": "0"
 	},
 	{
+		"LootTableID": "ReekwaterRand4Slot",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRand4Slot",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRand4Slot_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRand4Slot_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandOvercharged",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandOvercharged",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandOvercharged_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandOvercharged_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandSecondWind",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandSecondWind",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandSecondWind_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandSecondWind_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandEnrage",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandEnrage",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandEnrage_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandEnrage_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandPotion",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "[LBID]ReekwaterRandPotion"
+	},
+	{
+		"LootTableID": "ReekwaterRandPotion_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "5"
+	},
+	{
+		"LootTableID": "ReekwaterRandPotion_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandPerkItem",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "[LBID]PerkCharmMats_All"
+	},
+	{
+		"LootTableID": "ReekwaterRandPerkItem_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "15"
+	},
+	{
+		"LootTableID": "ReekwaterRandPerkItem_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandDagger",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "1hDagger_Slot2_DropT5",
+		"GearScoreRange1": "750",
+		"Item2": "1hDagger_Slot3_DropT5",
+		"GearScoreRange2": "750",
+		"Item3": "1hDagger_Slot4_DropT5",
+		"GearScoreRange3": "750"
+	},
+	{
+		"LootTableID": "ReekwaterRandDagger_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1",
+		"Item2": "1",
+		"Item3": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandDagger_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0",
+		"Item2": "0",
+		"Item3": "0"
+	},
+	{
 		"LootTableID": "Season8Items",
 		"AND/OR": "AND",
 		"Conditions": ["S8Prog"],
@@ -60250,5 +60130,142 @@
 		"Item16": "0",
 		"Item17": "0",
 		"Item18": "0"
+	},
+	{
+		"LootTableID": "S10Craft_MakeGood",
+		"AND/OR": "AND",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "FALSE",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "FALSE",
+		"LootBiasingChanceOverride": 0,
+		"Item1": "IngotT52",
+		"Item2": "TimberT52",
+		"Item3": "ClothT52",
+		"Item4": "BlockT52",
+		"Item5": "Matrix_Weapon",
+		"Item6": "Matrix_Armor",
+		"Item7": "Matrix_Trinket",
+		"Item8": "LeatherT52"
+	},
+	{
+		"LootTableID": "S10Craft_MakeGood_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "50",
+		"Item2": "50",
+		"Item3": "50",
+		"Item4": "50",
+		"Item5": "3",
+		"Item6": "3",
+		"Item7": "3",
+		"Item8": "50"
+	},
+	{
+		"LootTableID": "S10Craft_MakeGood_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0",
+		"Item2": "0",
+		"Item3": "0",
+		"Item4": "0",
+		"Item5": "0",
+		"Item6": "0",
+		"Item7": "0",
+		"Item8": "0"
+	},
+	{
+		"LootTableID": "S10Umbral_MakeGood",
+		"AND/OR": "AND",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "FALSE",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "FALSE",
+		"LootBiasingChanceOverride": 0,
+		"Item1": "Coin_Stack_3000"
+	},
+	{
+		"LootTableID": "S10Umbral_MakeGood_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "S10Umbral_MakeGood_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "MakeGood_PerkCache",
+		"AND/OR": "AND",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "FALSE",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "PerkCharmMaterial_1",
+		"Item2": "PerkCharmMaterial_2",
+		"Item3": "PerkCharmMaterial_3",
+		"Item4": "PerkCharmMaterial_4",
+		"Item5": "PerkCharmMaterial_5",
+		"Item6": "PerkCharmMaterial_6",
+		"Item7": "PerkCharmMaterial_7",
+		"Item8": "PerkCharmMaterial_8",
+		"Item9": "PerkCharmMaterial_9",
+		"Item10": "PerkCharmMaterial_10",
+		"Item11": "PerkCharmMaterial_11",
+		"Item12": "ChromaticSeal"
+	},
+	{
+		"LootTableID": "MakeGood_PerkCache_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "6",
+		"Item2": "6",
+		"Item3": "6",
+		"Item4": "6",
+		"Item5": "6",
+		"Item6": "6",
+		"Item7": "6",
+		"Item8": "6",
+		"Item9": "6",
+		"Item10": "6",
+		"Item11": "6",
+		"Item12": "5"
+	},
+	{
+		"LootTableID": "MakeGood_PerkCache_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0",
+		"Item2": "0",
+		"Item3": "0",
+		"Item4": "0",
+		"Item5": "0",
+		"Item6": "0",
+		"Item7": "0",
+		"Item8": "0",
+		"Item9": "0",
+		"Item10": "0",
+		"Item11": "0",
+		"Item12": "0"
 	}
 ]

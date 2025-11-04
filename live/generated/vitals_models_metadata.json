@@ -902,7 +902,7 @@
 			"BearElemental_Named_05WC03",
 			"BearElemental_Named_08QP03",
 			"BearElemental_Named_14AC11b_ELITE",
-			"BearElemental_Named_ELITE_05WC10",
+			"BearElemental_Named_ELITE_05WC10_Invulnerable",
 			"FL_BearElemental_Named_09FL08",
 			"FL_MIM_BearElemental",
 			"FL_MIM_Statue_BearElemental"
@@ -1517,6 +1517,7 @@
 			"FL_Spriggan_Adolescent_Named_09FL03",
 			"FL_Spriggan_Adolescent_Named_09fl10",
 			"FL_Spriggan_Adolescent_Named_09fl13",
+			"RW_Siege_Pool_Named_Spriggan_70",
 			"Spriggan_Adolescent",
 			"Underworld_Spriggan",
 			"Underworld_Spriggan_Elite"
@@ -2607,14 +2608,6 @@
 		"adb": "animations/mannequin/adb/npc_tendril_anims.adb",
 		"tags": ["Corrupted", "DT5", "HeartlessSeraph"],
 		"vitalIds": ["Trial_Quest_Seraphim_Minion_Tendril"]
-	},
-	{
-		"id": "d2fe2ec5f554013f3775bf025e438b26",
-		"cdf": "objects/characters/npc/supernatural/corrupted_tendril/corrupted_tendril.cdf",
-		"mtl": "",
-		"adb": "animations/mannequin/adb/npc_tendril_anims.adb",
-		"tags": ["Gourdspewer_VineLeg"],
-		"vitalIds": ["Gourdspewer_VineLeg_Minion_Halloween_2022"]
 	},
 	{
 		"id": "5c4e5c398a397eb819ca613b8d7416ef",
@@ -3825,8 +3818,7 @@
 			"Undead_Grenadier_58",
 			"Undead_Grenadier_60",
 			"Undead_Grenadier_63_ELITE",
-			"Undead_Grenadier_64_ELITE",
-			"Undead_Grenadier_Named_05WC11"
+			"Undead_Grenadier_64_ELITE"
 		]
 	},
 	{
@@ -4201,6 +4193,7 @@
 		"adb": "animations/mannequin/adb/npc_risen_anims.adb",
 		"tags": ["BlightFiend", "Both_Arms", "SwampFiend", "Unstable"],
 		"vitalIds": [
+			"RW_Siege_Pool_Unstable_Swamp_Fiend_70",
 			"Unstable_Swamp_Fiend",
 			"Unstable_Swamp_Fiend_59",
 			"Unstable_Swamp_Fiend_59_WaveEvent",
@@ -4236,7 +4229,8 @@
 			"FL_Swamp_Dryad_Prowler_09FL03",
 			"FL_Swamp_Dryad_Prowler_09FL03a",
 			"FL_Swamp_Dryad_Prowler_09FL08",
-			"FL_Swamp_Dryad_Prowler_Named_09FL03a"
+			"FL_Swamp_Dryad_Prowler_Named_09FL03a",
+			"Swamp_Dryad_Prowler_ELITE_05WC10"
 		]
 	},
 	{
@@ -4398,6 +4392,7 @@
 		"vitalIds": [
 			"FL_Swamp_Dryad_Shaman_09FL10",
 			"FL_Swamp_Dryad_Shaman_Whisper",
+			"RW_Siege_Pool_Named_Shaman_70",
 			"Swamp_Dryad_Shaman",
 			"Swamp_Dryad_Shaman_58",
 			"Swamp_Dryad_Shaman_60",
@@ -4756,6 +4751,14 @@
 		"vitalIds": ["Evil_Knight_Commander", "Evil_Knight_Commander_Catacombs", "Evil_Knight_Heavy_Named_08QP02"]
 	},
 	{
+		"id": "0f576d24e0cdb37028c19b1d774edef6",
+		"cdf": "objects/characters/npc/supernatural/evilknightcommander/evilknightcommander.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/npc_human_anims.adb",
+		"tags": ["Human"],
+		"vitalIds": ["Evil_Knight_Commander", "Evil_Knight_Commander_FireVariant"]
+	},
+	{
 		"id": "2da284f6fb7a78351c42a7b7c4fbd63d",
 		"cdf": "objects/characters/npc/supernatural/evilknightcommander/evilknightcommander.cdf",
 		"mtl": "objects/characters/npc/natural/myrddin/arcane_energy_mesh_myr.mtl",
@@ -4822,6 +4825,14 @@
 		]
 	},
 	{
+		"id": "149a4cbf1eda0383a28ecfc6fe80c3b1",
+		"cdf": "objects/characters/npc/supernatural/evilknightgreataxe/evilknightgreataxe.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/npc_human_anims.adb",
+		"tags": ["Human"],
+		"vitalIds": ["Evil_Knight_Greataxe", "Evil_Knight_Greataxe_DG_Greatcleave_00_00", "Evil_Knight_Greataxe_IceVariant"]
+	},
+	{
 		"id": "04e2a439c6559035f6e05b08d8a74de5",
 		"cdf": "objects/characters/npc/supernatural/evilknightgreataxe/evilknightgreataxe.cdf",
 		"mtl": "objects/characters/npc/natural/myrddin/arcane_energy_mesh_myr.mtl",
@@ -4857,6 +4868,14 @@
 			"Evil_Knight_Heavy_Elite_08QP02",
 			"Evil_Knight_Heavy_Named_14AC13"
 		]
+	},
+	{
+		"id": "b4d46d6b4391b3dc16100c2a7e61c9ab",
+		"cdf": "objects/characters/npc/supernatural/evilknightheavy/evilknightheavy.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/corruptionheavy_anims.adb",
+		"tags": ["EvilKnight"],
+		"vitalIds": ["Evil_Knight_Heavy", "Evil_Knight_Heavy_FireVariant"]
 	},
 	{
 		"id": "1fbe99393d9862925595028b6593400d",
@@ -4918,6 +4937,18 @@
 			"Evil_Knight_Longsword_Catacombs",
 			"Evil_Knight_Longsword_DG_GreatCleave01_00",
 			"Evil_Knight_Longsword_Elite_08QP02"
+		]
+	},
+	{
+		"id": "d3f705235f7edbd057c2c26daf44b169",
+		"cdf": "objects/characters/npc/supernatural/evilknightlongsword/evilknightlongsword.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/npc_human_anims.adb",
+		"tags": ["Human"],
+		"vitalIds": [
+			"Evil_Knight_Longsword",
+			"Evil_Knight_Longsword_DG_GreatCleave01_00",
+			"Evil_Knight_Longsword_IceVariant"
 		]
 	},
 	{
@@ -5394,7 +5425,12 @@
 		"mtl": "",
 		"adb": "animations/mannequin/adb/npc_ghost_anims.adb",
 		"tags": ["Boss", "Shackled"],
-		"vitalIds": ["Dunwood_Boss_Tower_Named_05", "Ghost_Shackled_Named_05", "Undead_Pirate_Brute_Named_ELITE_RW_02"]
+		"vitalIds": [
+			"Dunwood_Boss_Tower_Named_05",
+			"Ghost_Shackled_Named_05",
+			"Ghost_Shackled_Named_ELITE_RW",
+			"Undead_Pirate_Brute_Named_ELITE_RW_02"
+		]
 	},
 	{
 		"id": "b836d97bd38676acd4b416633baf8f96",
@@ -5579,22 +5615,6 @@
 			"Undead_GraveDigger_RE2",
 			"Undead_Hunter_Named_09"
 		]
-	},
-	{
-		"id": "b7b58deb47964aa2c2d73b2df47a20de",
-		"cdf": "objects/characters/npc/supernatural/halloweenboss/halloweenboss.cdf",
-		"mtl": "",
-		"adb": "animations/mannequin/adb/npc_monster/halloweenboss_family/halloweenboss_anims.adb",
-		"tags": null,
-		"vitalIds": ["HalloweenBoss"]
-	},
-	{
-		"id": "3fc9dd870f3dfb3bc3cb17cfd9d5cefe",
-		"cdf": "objects/characters/npc/supernatural/halloweengourdspewer/halloweengourdspewer.cdf",
-		"mtl": "",
-		"adb": "animations/mannequin/adb/npc_gourdspewer_anims.adb",
-		"tags": ["Fae", "Gourdspewer"],
-		"vitalIds": ["Gourdspewer_Halloween_2022"]
 	},
 	{
 		"id": "38c0e6c66e7e56b4dc45841fd85d0752",
@@ -6939,11 +6959,13 @@
 			"Dunwood_Boss_Tower_Named_01",
 			"Undead_Pirate_Brute",
 			"Undead_Pirate_Brute_08QP05",
+			"Undead_Pirate_Brute_70_ELITE_RW",
 			"Undead_Pirate_Brute_Named_05WC05c",
 			"Undead_Pirate_Brute_Named_05WC07",
 			"Undead_Pirate_Brute_Named_05WC08",
-			"Undead_Pirate_Brute_Named_05WC11",
-			"Undead_Pirate_Brute_Named_12MB06d"
+			"Undead_Pirate_Brute_Named_12MB06d",
+			"Undead_Pirate_Brute_Named_ELITE_RW_01",
+			"Undead_Pirate_Brute_Named_ELITE_RW_02"
 		]
 	},
 	{
@@ -6998,16 +7020,9 @@
 			"Undead_Shaman_Admiral_Minion",
 			"Undead_Shaman_DG_Cutlass_00",
 			"Undead_Shaman_Named_04NW10",
+			"Undead_Shaman_Named_ELITE_RW",
 			"WB_Brute_Cutlass_AdmiralBrute_ShamanMinion"
 		]
-	},
-	{
-		"id": "e83d707a6e8aa09d6c49d3d4e671a871",
-		"cdf": "objects/characters/npc/supernatural/pumpklin/pumpklin.cdf",
-		"mtl": "",
-		"adb": "animations/mannequin/adb/npc_broken_anims.adb",
-		"tags": ["Crawler", "Pumpklin"],
-		"vitalIds": ["Pumpklin_Halloween_2022"]
 	},
 	{
 		"id": "808d5e04633d04fd0edf8fae84253c79",
@@ -8715,6 +8730,14 @@
 		"vitalIds": ["Evil_Knight_Flame_Grunt"]
 	},
 	{
+		"id": "f701d8249781a24f37fc32b67c8110a9",
+		"cdf": "objects/characters/npc/supernatural/varangianflamegrunt/varangianflamegrunt.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/gruntanims.adb",
+		"tags": ["FlameGrunt", "FlameGrunt_Basic", "Grunt"],
+		"vitalIds": ["Evil_Knight_Flame_Grunt", "Evil_Knight_Heavy_FireVariant"]
+	},
+	{
 		"id": "f72b1fc8e4e3d9cbaf8e64b172139c7b",
 		"cdf": "objects/characters/npc/supernatural/varangiangruntmaster/varangiangruntmaster.cdf",
 		"mtl": "",
@@ -8734,6 +8757,14 @@
 			"Evil_Knight_LifeStaff_Elite_08QP02",
 			"Evil_Knight_LifeStaff_Named_DG_GreatCleave_01"
 		]
+	},
+	{
+		"id": "2ddbbb1f5062fabc05c2fa5514a3edae",
+		"cdf": "objects/characters/npc/supernatural/varangianhealer/varangianhealer.cdf",
+		"mtl": "materials/vfx/misc/soulwarden_color.mtl",
+		"adb": "animations/mannequin/adb/npc_human_anims.adb",
+		"tags": ["Human", "LifeStaff"],
+		"vitalIds": ["Evil_Knight_Greataxe_IceVariant", "Evil_Knight_LifeStaff"]
 	},
 	{
 		"id": "ea20576ef03f607997b6bdde51d5f4d9",

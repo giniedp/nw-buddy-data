@@ -485,6 +485,7 @@
 						<IfHasStatusEffect StatusEffect="Bow_Smoke"/>
 						<IfHasStatusEffect StatusEffect="Bow_Smoke_Long"/>
 						<IfHasStatusEffect StatusEffect="IceMagic_Entombed"/>
+						<IfExternalCondition ConditionName="Stealth"/>
 					</Or>
 					<Not>
 						<IfInput InputName="Start_Gathering"/>
@@ -509,6 +510,9 @@
 						<Not>
 							<IfHasStatusEffect StatusEffect="IceMagic_Entombed"/>
 						</Not>
+						<Not>
+							<IfExternalCondition ConditionName="Stealth"/>
+						</Not>
 					</And>
 					<IfInput InputName="Start_Gathering"/>
 				</Or>
@@ -520,6 +524,7 @@
 				<HidePlayerNameTag RunOnRemoteClients="true">
 					<Default OnEnter="PartiallyHidden"/>
 					<Conditional Name="PlayDead" OnEnter="FullyHidden"/>
+					<Conditional Name="Stealth" OnEnter="FullyHidden"/>
 					<Conditional Name="Prone" OnEnter="MostlyHidden"/>
 					<Conditional Name="Smoke" OnEnter="FullyHidden"/>
 					<Conditional Name="IceTomb" OnEnter="FullyHidden"/>

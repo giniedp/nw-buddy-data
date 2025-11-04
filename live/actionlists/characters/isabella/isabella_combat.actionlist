@@ -422,6 +422,13 @@
 						</AIAssignOrder>
 					</ThenActivity>
 				</IfThenElse>
+				<ModifyStatusEffects>
+					<Default>
+						<EffectsToRemoveOnEnter>
+							<EffectId EffectId="AI_Isabella_Dynasty_MinHealth_80"/>
+						</EffectsToRemoveOnEnter>
+					</Default>
+				</ModifyStatusEffects>
 			</Activities>
 		</Action>
 		<Action Name="Phase_3_Transition" FragmentName="Phase_3_Transition" Predictive="true">
@@ -439,6 +446,13 @@
 					<Default MotionMultiplier="1.00" RotationMultiplier="0.00" Decel="20.0,20.0,20.0" DisableGravity="false" InheritVelocity="false"/>
 				</AnimationDrivenMotion>
 			</Activities>
+			<ModifyStatusEffects>
+				<Default>
+					<EffectsToRemoveOnEnter>
+						<EffectId EffectId="AI_Isabella_Dynasty_MinHealth_60"/>
+					</EffectsToRemoveOnEnter>
+				</Default>
+			</ModifyStatusEffects>
 		</Action>
 		<Action Name="Attack_Call_Volley" FragmentName="Attack_Call_Volley" Predictive="true">
 			<ActivationCondition>

@@ -733,6 +733,30 @@
 			<FxScriptNodeParallelExecute/>
 			<FxScriptNodeExecuteAudioTrigger AttachToEntity="true" AttachmentJoint="" AttachmentJointRtpcName="" AudioTriggerName="Play_Affliction_Burn_Off" ExecuteOnLocalPlayer="true" ExecuteOnRemotePlayer="true" SoundObstructionType="Ignore"/>
 		</FxScript>
+		<FxScript Name="Stealth_FadeIn">
+			<FxScriptNodeParallelExecute>
+				<FxScriptNodeMaterialOverride MaterialKey="Stealth_FadeIn"/>
+				<FxScriptNodeSpawnParticleEffect AttachEmitterFollows="true" AttachIgnoreRotation="false" AttachJointName="xform" AttachAttachmentName="" AttachJointAlias="" AttachToEntity="true" AttachToJoint="true" CharacterSlot="0" EffectName="gen_practical.Poof.2mtallthin" KeepEmitterActive="false" KillOnExit="true" PosOffset="0,0,0" RotOffset="0,0,0" Scale="0.7" UnlimitedViewDist="false" UsePosOffset="false" UseRotOffset="false"/>
+			</FxScriptNodeParallelExecute>
+		</FxScript>
+		<FxScript Name="Stealth_FadeOut">
+			<FxScriptNodeParallelExecute>
+				<FxScriptNodeMaterialOverride MaterialKey="Stealth_FadeOut"/>
+				<FxScriptNodeSpawnParticleEffect AttachEmitterFollows="true" AttachIgnoreRotation="false" AttachJointName="xform" AttachAttachmentName="" AttachJointAlias="" AttachToEntity="true" AttachToJoint="true" CharacterSlot="0" EffectName="gen_practical.Poof.2mtallthin" KeepEmitterActive="false" KillOnExit="true" PosOffset="0,0,0" RotOffset="0,0,0" Scale="0.7" UnlimitedViewDist="false" UsePosOffset="false" UseRotOffset="false"/>
+			</FxScriptNodeParallelExecute>
+		</FxScript>
+		<FxScript Name="Stealth_FadeIn_Ghost">
+			<FxScriptNodeParallelExecute>
+				<FxScriptNodeMaterialOverride MaterialKey="Stealth_FadeIn_Ghost"/>
+				<FxScriptNodeSpawnParticleEffect AttachEmitterFollows="true" AttachIgnoreRotation="false" AttachJointName="xform" AttachAttachmentName="" AttachJointAlias="" AttachToEntity="true" AttachToJoint="true" CharacterSlot="0" EffectName="gen_practical.Poof.2mtallthin" KeepEmitterActive="false" KillOnExit="true" PosOffset="0,0,0" RotOffset="0,0,0" Scale="0.7" UnlimitedViewDist="false" UsePosOffset="false" UseRotOffset="false"/>
+			</FxScriptNodeParallelExecute>
+		</FxScript>
+		<FxScript Name="Stealth_FadeOut_Ghost">
+			<FxScriptNodeParallelExecute>
+				<FxScriptNodeMaterialOverride MaterialKey="Stealth_FadeOut_Ghost"/>
+				<FxScriptNodeSpawnParticleEffect AttachEmitterFollows="true" AttachIgnoreRotation="false" AttachJointName="xform" AttachAttachmentName="" AttachJointAlias="" AttachToEntity="true" AttachToJoint="true" CharacterSlot="0" EffectName="gen_practical.Poof.2mtallthin" KeepEmitterActive="false" KillOnExit="true" PosOffset="0,0,0" RotOffset="0,0,0" Scale="0.7" UnlimitedViewDist="false" UsePosOffset="false" UseRotOffset="false"/>
+			</FxScriptNodeParallelExecute>
+		</FxScript>
 		<FxScript Name="Status_Flail_Slam_Buff_ON">
 			<FxScriptNodeParallelExecute>
 				<FxScriptNodeSpawnParticleEffect AttachEmitterFollows="true" AttachIgnoreRotation="false" AttachJointName="" AttachAttachmentName="" AttachJointAlias="Spine" AttachToEntity="true" AttachToJoint="true" CharacterSlot="0" EffectName="wFX_Flail.Slam.Buff" KeepEmitterActive="false" KillOnExit="true" PosOffset="0,0,0" RotOffset="0,0,0" Scale="1.0" UnlimitedViewDist="false" UsePosOffset="false" UseRotOffset="false"/>
