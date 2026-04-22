@@ -21797,12 +21797,13 @@
 		"LootBiasingEnabled": "TRUE",
 		"LootBiasingChanceOverride": 1,
 		"Item1": "[LBID]RaidTokens",
-		"Item2": "[LBID]RaidMaterials",
-		"Item3": "[LBID]RaidSchematics",
-		"Item4": "[LBID]RaidInductors",
-		"Item5": "[LTID]SlottablePVEGear",
+		"Item2": "[LBID]RaidChromaticSeals",
+		"Item3": "[LBID]RaidMaterials",
+		"Item4": "[LBID]RaidSchematics",
+		"Item5": "[LBID]RaidInductors",
 		"Item6": "[LTID]SlottablePVEGear",
-		"Item7": "[LBID]InfixOnlyItems"
+		"Item7": "[LTID]SlottablePVEGear",
+		"Item8": "[LBID]InfixOnlyItems"
 	},
 	{
 		"LootTableID": "Raid_CompletionRewards_Qty",
@@ -21816,7 +21817,8 @@
 		"Item4": "1",
 		"Item5": "1",
 		"Item6": "1",
-		"Item7": "1"
+		"Item7": "1",
+		"Item8": "1"
 	},
 	{
 		"LootTableID": "Raid_CompletionRewards_Probs",
@@ -21826,11 +21828,12 @@
 		"LootBiasingChanceOverride": 0,
 		"Item1": "0",
 		"Item2": "0",
-		"Item3": "60000",
-		"Item4": "0",
+		"Item3": "0",
+		"Item4": "60000",
 		"Item5": "0",
 		"Item6": "0",
-		"Item7": "90000"
+		"Item7": "0",
+		"Item8": "90000"
 	},
 	{
 		"LootTableID": "CreatureLootRaidMonarch",
@@ -55281,7 +55284,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "1"
+		"Item1": "10"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestSmall_Probs",
@@ -55308,7 +55311,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "10-20"
+		"Item1": "100-200"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestMedium_Probs",
@@ -55336,8 +55339,8 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "20-30",
-		"Item2": "1"
+		"Item1": "200-300",
+		"Item2": "10"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestLarge_Probs",
@@ -55365,7 +55368,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "10-15"
+		"Item1": "100-150"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestElite_Probs",
@@ -55404,7 +55407,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "10-15",
+		"Item1": "100-150",
 		"Item2": "1",
 		"Item3": "4",
 		"Item4": "1",
@@ -55455,7 +55458,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "500"
+		"Item1": "5000"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestWeeklyKey_Probs",
@@ -55489,7 +55492,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "1",
+		"Item1": "10",
 		"Item2": "1",
 		"Item3": "1",
 		"Item4": "1",
@@ -55531,7 +55534,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "1-3"
+		"Item1": "10-30"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelCreatureCommon_Probs",
@@ -55560,7 +55563,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "3-6",
+		"Item1": "30-60",
 		"Item2": "1"
 	},
 	{
@@ -55590,7 +55593,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "6-10"
+		"Item1": "60-100"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelCreatureElite_Probs",
@@ -55618,7 +55621,7 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "12-17"
+		"Item1": "120-170"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelCreatureEliteBoss_Probs",
@@ -55646,8 +55649,8 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "45-55",
-		"Item2": "1"
+		"Item1": "450-550",
+		"Item2": "10"
 	},
 	{
 		"LootTableID": "ReekwaterUplevelChestLarge_Event_Probs",
@@ -55819,8 +55822,8 @@
 		"GSBonus": 0,
 		"MaxRoll": 0,
 		"LootBiasingChanceOverride": 0,
-		"Item1": "50",
-		"Item2": "1"
+		"Item1": "500",
+		"Item2": "10"
 	},
 	{
 		"LootTableID": "WardenBox_Probs",
@@ -55883,6 +55886,93 @@
 	},
 	{
 		"LootTableID": "ReekwaterRandOvercharged_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandElementallycharged",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandElementallycharged",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandElementallycharged_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandElementallycharged_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandFocused",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandFocused",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandFocused_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandFocused_Probs",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 1,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "0"
+	},
+	{
+		"LootTableID": "ReekwaterRandTenacity",
+		"AND/OR": "OR",
+		"RollBonusSetting": "IgnoreBonus",
+		"UseLevelGS": "0",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingEnabled": "1",
+		"LootBiasingChanceOverride": 1,
+		"Item1": "[LBID]ReekwaterRandTenacity",
+		"GearScoreRange1": "740"
+	},
+	{
+		"LootTableID": "ReekwaterRandTenacity_Qty",
+		"HWMMult": 0,
+		"GSBonus": 0,
+		"MaxRoll": 0,
+		"LootBiasingChanceOverride": 0,
+		"Item1": "1"
+	},
+	{
+		"LootTableID": "ReekwaterRandTenacity_Probs",
 		"HWMMult": 0,
 		"GSBonus": 0,
 		"MaxRoll": 1,
